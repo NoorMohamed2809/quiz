@@ -1,0 +1,104 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  overflow: hidden;
+  color: white;
+  background: linear-gradient(135deg,#020024,#090979,#00d4ff);
+}
+
+.container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0,0,0,0.6);
+  text-align: center;
+}
+
+/* science image */
+.science-img {
+  width: 120px;
+  margin: 10px;
+  animation: float 3s infinite;
+}
+
+.small {
+  width: 80px;
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+/* buttons */
+.btn {
+  width: 260px;
+  padding: 15px;
+  margin: 10px;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: linear-gradient(45deg,#00ffcc,#00ccff);
+  color: black;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px cyan;
+}
+
+.home-btn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 120px;
+}
+
+/* correct */
+.correct {
+  background: #00ff00 !important;
+  animation: pop 0.5s;
+}
+
+/* wrong */
+.wrong {
+  background: red !important;
+}
+
+@keyframes pop {
+  50% { transform: scale(1.4); }
+}
+
+/* text */
+#question {
+  font-size: 24px;
+  margin: 20px;
+  text-shadow: 0 0 10px cyan;
+}
+
+#quote {
+  margin-top: 20px;
+  color: #00ffcc;
+  font-size: 18px;
+}
+
+/* background animation */
+.bg-animation span {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  background: rgba(0,255,255,0.5);
+  border-radius: 50%;
+  animation: move 10s linear infinite;
+}
+
+@keyframes move {
+  0% { transform: translateY(100vh); }
+  100% { transform: translateY(-10vh); }
+}
